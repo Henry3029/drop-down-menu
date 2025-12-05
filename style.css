@@ -1,0 +1,138 @@
+ /* --- General Page Styles (Replacing Body/Header Tailwind Classes) --- */
+        body {
+            background-color: #f3f4f6; /* Equivalent of bg-gray-100 */
+            min-height: 100vh;
+            padding: 40px;
+            font-family: Arial, sans-serif;
+        }
+
+        .header-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1f2937; /* Equivalent of text-gray-800 */
+            margin-bottom: 8px;
+        }
+
+        .header-description {
+            color: #4b5563; /* Equivalent of text-gray-600 */
+            margin-bottom: 40px;
+        }
+
+        .dropdown-wrapper {
+            display: flex; /* Equivalent of flex */
+            gap: 48px; /* Equivalent of space-x-12 */
+        }
+
+        /* --- Dropdown Component Styles (Replacing Component Tailwind Classes) --- */
+
+        /* The root container for the dropdown, needed for positioning */
+        .reusable-dropdown {
+            position: relative; /* Equivalent of relative */
+            display: inline-block; /* Equivalent of inline-block */
+            text-align: left; /* Equivalent of text-left */
+        }
+
+        /* The main button that triggers the menu */
+        .dropdown-trigger {
+            display: inline-flex;
+            justify-content: center;
+            width: 100%;
+            border: 1px solid #d1d5db; /* Equivalent of border border-gray-300 */
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* Equivalent of shadow-sm */
+            padding: 8px 16px; /* Equivalent of px-4 py-2 */
+            background-color: white;
+            font-size: 14px;
+            color: #374151; /* Equivalent of text-gray-700 */
+            border-radius: 6px; /* Equivalent of rounded-md */
+            cursor: pointer;
+            transition: background-color 0.1s ease;
+        }
+
+        .dropdown-trigger:hover {
+            background-color: #f9fafb; /* Equivalent of hover:bg-gray-50 */
+        }
+
+        /* The icon next to the text */
+        .dropdown-trigger svg {
+            margin-left: 8px; /* Equivalent of ml-2 */
+            height: 20px; /* Equivalent of h-5 */
+            width: 20px; /* Equivalent of w-5 */
+            fill: currentColor;
+        }
+
+        /* --- Menu List Container --- */
+        .dropdown-menu {
+            /* Positioning */
+            position: absolute;
+            z-index: 10;
+            margin-top: 8px; /* Equivalent of mt-2 */
+            width: 224px; /* Default width for menu 1 (w-56) */
+
+            /* Appearance */
+            border-radius: 6px; /* Equivalent of rounded-md */
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* Equivalent of shadow-lg */
+            background-color: white;
+            border: 1px solid rgba(0, 0, 0, 0.05); /* Equivalent of ring-1 ring-black ring-opacity-5 */
+            
+            /* Initial Hidden State (Custom CSS from previous version) */
+            transition: opacity 0.2s ease-in-out, visibility 0.2s ease-in-out, transform 0.2s ease-in-out;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-5px);
+        }
+        
+        /* Specific positioning for the second menu */
+        #actions-menu {
+            width: 160px; /* Equivalent of w-40 */
+            right: 0; /* Align left */
+        }
+
+        /* --- Active (Visible) State --- */
+        .dropdown-menu.active {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        /* --- Menu Items --- */
+        .menu-list {
+            padding-top: 4px; /* Equivalent of py-1 */
+            padding-bottom: 4px; /* Equivalent of py-1 */
+        }
+
+        .menu-item {
+            display: block;
+            padding: 8px 16px; /* Equivalent of px-4 py-2 */
+            font-size: 14px;
+            color: #374151; /* Equivalent of text-gray-700 */
+            text-decoration: none;
+            transition: background-color 0.1s ease;
+        }
+
+        .menu-item:hover {
+            background-color: #4f46e5; /* Equivalent of hover:bg-indigo-500 */
+            color: white; /* Equivalent of hover:text-white */
+        }
+
+        .logout-button:hover {
+            background-color: #ef4444; /* Equivalent of hover:bg-red-500 */
+            color: white;
+        }
+
+        .green-item:hover {
+            background-color: #10b981; /* Equivalent of hover:bg-green-500 */
+            color: white;
+        }
+
+        /* Reset for the button inside the form */
+        .logout-button {
+            display: block;
+            width: 100%;
+            text-align: left;
+            border: none;
+            background: none;
+            padding: 8px 16px;
+            font-size: 14px;
+            color: #374151;
+            cursor: pointer;
+        }

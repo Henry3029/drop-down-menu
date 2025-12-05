@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reusable Dropdown Menu, (vanilla style)</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <header>
+        <h1 class="header-title">Reusable Dropdown Component (Vanilla CSS)</h1>
+        <p class="header-description">All styling is now handled by descriptive CSS class names.</p>
+    </header>
+
+    <div class="dropdown-wrapper">
+        <!-- Dropdown 1: Profile Menu (Click Trigger) -->
+        <div class="reusable-dropdown" data-trigger="click">
+            <div>
+                <button type="button" class="dropdown-trigger">
+                    User Profile
+                    <!-- Standard SVG Icon -->
+                    <svg style="margin-left: 8px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Menu Content -->
+            <div class="dropdown-menu">
+                <div class="menu-list" role="menu" aria-orientation="vertical" aria-labelledby="menu-button" tabindex="-1">
+                    <a href="#" class="menu-item" role="menuitem" tabindex="-1">Account settings</a>
+                    <a href="#" class="menu-item" role="menuitem" tabindex="-1">Support</a>
+                    <a href="#" class="menu-item" role="menuitem" tabindex="-1">License</a>
+                    <form method="POST" action="#" role="none">
+                        <button type="submit" class="logout-button" role="menuitem" tabindex="-1">
+                            Sign out
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dropdown 2: Actions Menu (Hover Trigger) -->
+        <div class="reusable-dropdown" data-trigger="hover">
+            <div>
+                <button type="button" class="dropdown-trigger">
+                    Quick Actions
+                    <!-- Standard SVG Icon -->
+                    <svg style="margin-left: 8px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Menu Content -->
+            <div class="dropdown-menu" id="actions-menu">
+                <div class="menu-list" role="menu" aria-orientation="vertical" aria-labelledby="menu-button" tabindex="-1">
+                    <a href="#" class="menu-item green-item" role="menuitem" tabindex="-1">New Task</a>
+                    <a href="#" class="menu-item green-item" role="menuitem" tabindex="-1">Export Data</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
